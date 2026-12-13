@@ -1,17 +1,15 @@
-# odolog
+# OdoLog — Vehicle & Asset Maintenance Tracker
 
-A new Flutter project.
+Aplikasi pencatatan perawatan kendaraan dan perangkat berbasis **Flutter** dengan penyimpanan lokal **SQLite (`sqflite` & `sqflite_common_ffi`)** secara offline.
 
-## Getting Started
+## Fitur Utama
+- **CRUD Lengkap:** Tambah, lihat, edit, dan hapus data unit maupun riwayat servis menggunakan *parameterized query*.
+- **Persistensi & Mode Penyimpanan:** Pilihan mode simpan permanen (SQLite file) atau sementara (*in-memory*), lengkap dengan fitur reset data.
+- **Migrasi Skema (`version: 2`):** Fitur *Pin* untuk menyematkan unit utama dan catatan servis penting ke urutan teratas.
+- **Pencarian Real-Time (`LIKE`):** Filter riwayat servis berdasarkan jenis perawatan, bengkel, atau catatan.
+- **Statistik Pengeluaran (`SUM` + `GROUP BY`):** Ringkasan akumulasi biaya perawatan per jenis servis.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+```bash
+flutter pub get
+flutter run -d windows
